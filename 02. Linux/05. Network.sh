@@ -27,6 +27,7 @@ ip neigh show
 ip -4 neigh show
 ip -6 neigh show
 ip neig show
+ip neighbour show
 
 # NetworkManager status
 nmcli general status
