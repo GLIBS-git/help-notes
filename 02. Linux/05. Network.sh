@@ -1,7 +1,5 @@
 # Send 4 commands like in Windows
 ping -c4 ya.ru
-# In Windows: number pakets is -n, space is required (in Linux - c, space is optional)
-ping -n 10 ya.ru
 # Unlimited sending commands ([ Ctrl ] + [ C ] to stop)
 ping ya.ru
 # Ping over IPv4
